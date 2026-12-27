@@ -4,7 +4,7 @@
 [![Engines: Godot 4 + Unity URP 2D](https://img.shields.io/badge/Engines-Godot_4_%7C_Unity_URP_2D-blue.svg)](#engine-compatibility)
 [![Pure Math: Zero External Textures](https://img.shields.io/badge/Textures_Required-Zero-orange.svg)](#why-zero-texture-shaders)
 
-> **Weekend Launch Offer (Auto-Applied via Links Below):** Code `LAUNCH` automatically discounts individual Pro packs (`$2.49–$3.99`) and cuts the **Complete 6-Pack Mega Bundle from `$14.99` to `$9.99`** at checkout.
+> **Launch Offer (Auto-Applied via Links Below):** Code `LAUNCH` automatically discounts individual Pro packs (`$2.49–$3.99`) and cuts the **Complete 6-Pack Mega Bundle from `$14.99` to `$9.99`** at checkout.
 
 **Pure-math, zero-external-texture 2D combat & retro shaders** for **Godot 4.x (`canvas_item`)** and **Unity URP 2D (SRP Batcher compatible)**, paired with a live **WebGL2 Shader Playground** on itch.io so you can tweak every uniform in your browser before importing.
 
