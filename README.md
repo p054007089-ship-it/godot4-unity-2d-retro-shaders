@@ -4,7 +4,7 @@
 [![Engines: Godot 4 + Unity URP 2D](https://img.shields.io/badge/Engines-Godot_4_%7C_Unity_URP_2D-blue.svg)](#engine-compatibility)
 [![Pure Math: Zero External Textures](https://img.shields.io/badge/Textures_Required-Zero-orange.svg)](#why-zero-texture-shaders)
 
-> **Launch Offer (Auto-Applied via Links Below):** Code `LAUNCH` automatically discounts individual Pro packs (`$2.49–$3.99`) and cuts the **Complete 6-Pack Mega Bundle from `$14.99` to `$9.99`** at checkout.
+> **Native itch.io Bundle (Save $10.45 / 51% Off — No Redirect):** Get **all 6 full CC0 packs together for $9.99** (regularly $20.44 separately) directly on itch.io: [https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0](https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0)
 
 **Pure-math, zero-external-texture 2D combat & retro shaders** for **Godot 4.x (`canvas_item`)** and **Unity URP 2D (SRP Batcher compatible)**, paired with a live **WebGL2 Shader Playground** on itch.io so you can tweak every uniform in your browser before importing.
 
@@ -17,9 +17,9 @@
 <p align="center">
   <strong><a href="https://p054007089.itch.io/2d-retro-combat-shaders-pack" target="_blank" rel="noopener">▶ Launch Live WebGL2 Playground on itch.io (Free, Zero Signup)</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://hocheung5.gumroad.com/l/2d-retro-combat-shaders-pack/LAUNCH" target="_blank" rel="noopener">Full 20-Shader Pro Pack ($5.99)</a>
+  <a href="https://p054007089.itch.io/2d-retro-combat-shaders-pack" target="_blank" rel="noopener">Full 20-Shader Pro Pack ($3.99)</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://hocheung5.gumroad.com/l/complete-indie-retro-gamedev-bundle/LAUNCH" target="_blank" rel="noopener">All 6 CC0 Packs Mega Bundle ($14.99)</a>
+  <a href="https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0" target="_blank" rel="noopener">All 6 CC0 Packs Mega Bundle ($9.99 — Save 51%)</a>
 </p>
 
 ---
@@ -65,7 +65,7 @@ Drop these 6 production shader files straight into your Godot 4 or Unity URP 2D 
 
 If the 3 free starter shaders help your workflow and you want all **20 combat, retro display, environment, and UI polish shaders** ready to drop in:
 
-| Feature | This Free Repo (CC0) | [Full 20-Shader Pro Pack ($5.99)](https://hocheung5.gumroad.com/l/2d-retro-combat-shaders-pack/LAUNCH) | [Complete 6-Pack Retro GameDev Mega Bundle ($14.99)](https://hocheung5.gumroad.com/l/complete-indie-retro-gamedev-bundle/LAUNCH) |
+| Feature | This Free Repo (CC0) | [Full 20-Shader Pro Pack ($3.99)](https://p054007089.itch.io/2d-retro-combat-shaders-pack) | [Complete 6-Pack Retro GameDev Mega Bundle ($9.99 — Save 51%)](https://itch.io/s/251082/complete-indie-retro-game-dev-6-pack-mega-bundle-cc0) |
 | :--- | :---: | :---: | :---: |
 | Combat Shaders (`01`–`03`: Hit Flash, Outline, Fire Dissolve) | 3 (Godot 4 + Unity) | All 5 (incl. Chromatic Shockwave, Knockback Jitter) | Included |
 | Retro / Display (`06`–`10`: CRT, GameBoy LCD, VHS, Bayer 4&times;4, Palette LUT) | Live Preview on itch.io | All 5 (Godot 4 + Unity) | Included |
